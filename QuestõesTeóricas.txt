@@ -1,0 +1,45 @@
+
+                                                                                   ============== PROVA TEÓRICA PARTE 1 ==================
+
+
+1)
+
+A simbologia significa que a classe é abstrata e vai depender das classes que herdam dela para dar seguimento a ação de um determinado método.
+
+2)
+
++ Significa public | - Siginifica private
+
+3) 
+
+As linhas sinalizam o significado de herança entre as classes, mostrando que, as classes gerente e desenvolvedor herdam da classe funcionario, mesmo que tenham seus respectivos atributos ainda herdam atributos incomuns da classe pai, a classe funcionario
+
+4)
+
+As sublcasses tem que ter este metodo pq é um metodo abstrato, ou seja ele depende da implementação das subclasses
+
+
+5)
+
+Não podem ser acessados, pois são privados, porém podemos usar o protected, que concerta isso
+
+
+									       	 ============== PROVA TEÓRICA PARTE 2 ==================
+ 
+
+1) POO é um paradigma de programação que serve para padronizar a mesma, um exemplo de seus beneficios, seria um projeto de mais de 10 mil linhas produzido por uma enorme equipe, sem nenhum padrão manutenção e atualizações no código seria um desafio, mas com a orientação a objetos, isso não se torna um problema alarmante.
+
+2) Uma classe armazena métodos e atributos, além de organizar o código, exemplo: A classe Pessoa.cs, armazena dois atributos: Nome e Idade, e um método Apresentar()
+
+3) Um objeto é a instancia de uma classe, ele é caracterizado pelo operador  "new" lá na program, que indica a criação de um novo objeto
+
+
+4) A herança é o conceito de herdar de uma classe para outra, sua vantagem é a "reciclagem" de códigos, segue o exemplo: tenho 3 classes, Diretor, Professor e Aluno, todas tem seus atributos individuais, como salário por exemplo, mas todos eles tem atributos incomum, como Nome e Idade, todos eles tem, ou seja, pra eu não precisar escrever o mesmo código repetidas vezes, eu uso a herança, para herdar os atributos e metodos incomuns.
+
+
+5) Uma classe abstrata é uma espécie de método, do qual depende de outros para funcionar, depende da implementação de outros atributos e métodos, podemos usa-lo em um sistema de bonificação, é uma classe que não pode ser instanciada
+
+6) Interface é um conjunto de metodos que uma classe deve implementar
+
+7) Uma interface deve implementar apenas metodos, uma classe abstrata pode implementar métodos e atributos.
+
